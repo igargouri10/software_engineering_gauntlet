@@ -1,0 +1,4 @@
+users = {}
+providers = {}
+slots = {}
+bookings = {}
